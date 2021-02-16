@@ -24,4 +24,8 @@ La automatización de clientes No B2B se realiza en dos procesos para Colombia u
 
 **Colsubsidio.** TBD
 
+Para los procesos realizados en Python, se tiene que realizar un cruce con catalogo de precios que no se encuentra en una DB para calcular los montos y enviarlos, ese catalogo que se encuentra en un archivo se debe ir actualizando de acuerdo a lo indicado por el BI del país.
+
+Los procesos via Visual Basic para calcular el Monto se hace un cruce con una matriz de precios que se encuentra en la DB la cual se va actualizando de acuerdo a las indicación del BI del país.
+
 
