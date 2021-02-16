@@ -1,4 +1,4 @@
-La automatización de clientes No B2B se realiza en dos procesos para Colombia uno interno desarrollo interno del equipo de IT en Visual Basic y otro en el cual se transforma la data para tener un layout que nos indico el equipo de ISV para su carga en la plataforma que ellos manejan, los clientes No B2B y su status son los siguientes:
+La automatización de clientes No B2B se realiza en dos procesos para Colombia uno interno desarrollo interno del equipo de IT en _Visual Basic_ y otro en el cual se transforma vía _Python_  para tener un layout que nos indico el equipo de ISV para su carga en la plataforma que ellos manejan, los clientes No B2B y su status son los siguientes:
 
 **Copservir.** Python / Producción
  
@@ -13,3 +13,15 @@ La automatización de clientes No B2B se realiza en dos procesos para Colombia u
 **Tradicional.** Python / Desarrollo
 
 **AXA.** Visual Basic / Producción (No han enviado información real las ultimas semanas por lo que no se esta cargando)
+
+**Unidrogas.** Producción
+
+**EVE.** TBD
+
+**Internacional de Drogas.** TBD
+
+**Cruz Verde.** TBD
+
+**Colsubsidio.** TBD
+
+
