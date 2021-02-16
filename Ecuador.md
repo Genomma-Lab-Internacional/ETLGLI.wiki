@@ -1,1 +1,0 @@
-Información correspondiente a los clientes Ecuador y su proceso de SellOut / Inventarios
