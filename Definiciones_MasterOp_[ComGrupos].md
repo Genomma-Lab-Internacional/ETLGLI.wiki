@@ -18,7 +18,7 @@
 
 [GrpMonitoreado]. _ID para identificar si el cliente es Monitoreado (1) o No Monitoreado (0)_
 
-[GrpFactGrupo]. _Sin Identificar_
+[GrpFactGrupo]. _No Identificado_
 
 [GrpSeMuestra]. _ID para identificar si esta Activo (1) o inactivo (0)_
 
