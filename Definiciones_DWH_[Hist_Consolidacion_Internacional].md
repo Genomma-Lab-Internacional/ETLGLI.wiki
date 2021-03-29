@@ -24,4 +24,4 @@ FROM [Gnm_DWH].[dbo].[Hist_Consolidacion_Internacional]
 
 
 
-Negrillas-Campo llave
+> > Negrillas-Campo llave
